@@ -30,11 +30,11 @@ This project is evaluated on two standard VI-ReID benchmarks:
 
 ### 1. SYSU-MM01
 - A large-scale RGB-IR person re-identification dataset captured by 6 cameras (4 RGB + 2 IR) in both indoor and outdoor environments.
-- **Download:** Apply for access at the [official SYSU-MM01 page](http://isee.sysu.edu.cn/project/RGBIRReID.htm).
+- **Download:** Apply for access at the [official SYSU-MM01 page](http://isee.sysu.edu.cn/project/RGBIRReID.htm, https://github.com/wuancong/SYSU-MM01).
 
 ### 2. RegDB
 - Collected using a dual camera system (visible + far-infrared), containing 412 identities with 10 images per identity per modality.
-- **Download:** Apply for access at the [official RegDB page](http://dm.dongguk.edu/link.html).
+- **Download:** Apply for access at the [official RegDB page](http://dm.dongguk.edu/link.html, https://opendatalab.com/OpenDataLab/RegDB).
 
 After downloading, organize the datasets as follows:
 
